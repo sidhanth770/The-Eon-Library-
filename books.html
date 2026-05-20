@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+
+  <link rel="icon" href="./images/The_Eon_Library_Logo_Final.jpg" type="image/gif" sizes="32x32">
+   <!-- Google Fonts -->
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+
+   <!-- Bootstrap CSS -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+   <!-- Bootstrap Icons -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Bootstrap CSS -->
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.1/css/all.css"
+    integrity="sha384-vp86vTRFVJgpjF9jiIGPEEqYqlDwgyBgEF109VFjmqGmIY/Y4HV4d3Gp2irVfcrp" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous" />
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous"> -->
+
+
+  <link rel="stylesheet" href="style/footer.css" />
+  <link rel="stylesheet" href="style/header-otherpages.css">
+  <link rel="stylesheet" href="style/research.css">
+
+  <link rel="icon" href="images/The_Eon_Library_Logo_Final.jpg" type="image/x-icon" />
+  <title> Books</title>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+<body>
+  <!-- header sec start -->
+  <header class="header">
+    <div class="container-fluid mx-auto navbar_container">
+      <div class="row" id="nav">
+        <div class="col-md-10 col-11 mx-auto">
+          <nav class="navbar navbar-expand-lg navbar-light">
+            <a class="navbar-brand" href="index.html"><img src="images/logo.png" class="img-fluid" alt="Logo" /></a> 
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav ml-auto">
+                <li class="nav-item ">
+                  <a class="nav-link" href="./index.html">home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="./news.html">news</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="./blogs.html">blogs</a>
+                </li>
+                <li class="nav-item ">
+                  <a class="nav-link" href="./research.html">research</a>
+                </li>
+                <li class="nav-item active">
+                  <a class="nav-link" href="books.html">books</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="contactus.html">contact us</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- header sec end     -->
+
+  <main class="container my-5 flex-fill">
+    <h1 class="mb-4 text-center">Books Collection</h1>
+
+    <!-- FILTERS -->
+    <div class="text-center mb-4" id="filters">
+        <button ><a class="nav-link" href="audiobooks.html">Audiobooks</a></button>
+        <button class="btn me-2" data-filter="free">Free</button>
+        <button class="btn" data-filter="paid">Paid</button>
+    </div>
+
+    <!-- BOOK GRID -->
+    <div class="row g-4" id="booksGrid">
+
+        <!-- 1 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="free">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-img-container">
+                    <img src="images/book1.jpg" data-full="images/book1.jpg" alt="The Time Machine"
+                        class="card-img-top book-cover" />
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">The Time Machine</h5>
+                    <p class="card-text"><strong>Author:</strong> H. G. Wells</p>
+                    <p class="card-text"><strong>Genre:</strong> Science Fiction</p>
+                    <p class="card-text"><strong>Format:</strong> e-Book / Physical</p>
+                    <p class="card-text rating">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-half"></i>
+                        <span class="ms-2">4.5</span>
+                    </p>
+                    <p class="card-text price text-primary fw-semibold">Free</p>
+                </div>
+                <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+                    <button class="btn btn-outline-secondary select-btn">Select</button>
+                    <button class="btn btn-primary buy-btn">Buy</button>
+                    <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descModalTimeMachine">
+                        Description
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-img-container">
+                    <img src="images/book2.jpg" data-full="images/book2.jpg" alt="Pride and Prejudice"
+                        class="card-img-top book-cover" />
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Pride and Prejudice</h5>
+                    <p class="card-text"><strong>Author:</strong> Jane Austen</p>
+                    <p class="card-text"><strong>Genre:</strong> Classic Romance</p>
+                    <p class="card-text"><strong>Format:</strong> Physical</p>
+                    <p class="card-text rating">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                        <span class="ms-2">4.0</span>
+                    </p>
+                    <p class="card-text price text-primary fw-semibold">£9.99</p>
+                </div>
+                <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+                    <button class="btn btn-outline-secondary select-btn">Select</button>
+                    <button class="btn btn-primary buy-btn">Buy</button>
+                    <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descModalPridePrejudice">
+                        Description
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-img-container">
+                    <img src="images/book3.jpg" data-full="images/book3.jpg" alt="Clean Code"
+                        class="card-img-top book-cover" />
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Clean Code</h5>
+                    <p class="card-text"><strong>Author:</strong> Robert C. Martin</p>
+                    <p class="card-text"><strong>Genre:</strong> Software Engineering</p>
+                    <p class="card-text"><strong>Format:</strong> e-Book</p>
+                    <p class="card-text rating">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i>
+                        <span class="ms-2">5.0</span>
+                    </p>
+                    <p class="card-text price text-primary fw-semibold">£24.99</p>
+                </div>
+                <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+                    <button class="btn btn-outline-secondary select-btn">Select</button>
+                    <button class="btn btn-primary buy-btn">Buy</button>
+                    <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descModalCleanCode">
+                        Description
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="free">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-img-container">
+                    <img src="images/book4.jpg" data-full="images/book4.jpg" alt="1984"
+                        class="card-img-top book-cover" />
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">1984</h5>
+                    <p class="card-text"><strong>Author:</strong> George Orwell</p>
+                    <p class="card-text"><strong>Genre:</strong> Dystopian</p>
+                    <p class="card-text"><strong>Format:</strong> e-Book / Physical</p>
+                    <p class="card-text rating">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i>
+                        <span class="ms-2">4.2</span>
+                    </p>
+                    <p class="card-text price text-primary fw-semibold">Free</p>
+                </div>
+                <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+                    <button class="btn btn-outline-secondary select-btn">Select</button>
+                    <button class="btn btn-primary buy-btn">Buy</button>
+                    <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descModal1984">
+                        Description
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-img-container">
+                    <img src="images/book5.jpg" data-full="images/book5.jpg" alt="To Kill a Mockingbird"
+                        class="card-img-top book-cover" />
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">To Kill a Mockingbird</h5>
+                    <p class="card-text"><strong>Author:</strong> Harper Lee</p>
+                    <p class="card-text"><strong>Genre:</strong> Classic Fiction</p>
+                    <p class="card-text"><strong>Format:</strong> Physical</p>
+                    <p class="card-text rating">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-half"></i>
+                        <span class="ms-2">4.8</span>
+                    </p>
+                    <p class="card-text price text-primary fw-semibold">£12.99</p>
+                </div>
+                <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+                    <button class="btn btn-outline-secondary select-btn">Select</button>
+                    <button class="btn btn-primary buy-btn">Buy</button>
+                    <button class="btn btn-info" data-bs-toggle="modal"
+                        data-bs-target="#descModalToKillAMockingbird">
+                        Description
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-img-container">
+                    <img src="images/book6.jpg" data-full="images/book6.jpg" alt="The Hobbit"
+                        class="card-img-top book-cover" />
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">The Hobbit</h5>
+                    <p class="card-text"><strong>Author:</strong> J.R.R. Tolkien</p>
+                    <p class="card-text"><strong>Genre:</strong> Fantasy</p>
+                    <p class="card-text"><strong>Format:</strong> Physical</p>
+                    <p class="card-text rating">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-half"></i>
+                        <span class="ms-2">4.7</span>
+                    </p>
+                    <p class="card-text price text-primary fw-semibold">£15.99</p>
+                </div>
+                <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+                    <button class="btn btn-outline-secondary select-btn">Select</button>
+                    <button class="btn btn-primary buy-btn">Buy</button>
+                    <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descModalHobbit">
+                        Description
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-img-container">
+                    <img src="images/book7.jpg" data-full="images/book7.jpg" alt="The Pragmatic Programmer"
+                        class="card-img-top book-cover" />
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">The Pragmatic Programmer</h5>
+                    <p class="card-text"><strong>Author:</strong> Andrew Hunt & David Thomas</p>
+                    <p class="card-text"><strong>Genre:</strong> Software Development</p>
+                    <p class="card-text"><strong>Format:</strong> e-Book / Physical</p>
+                    <p class="card-text rating">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-half"></i>
+                        <span class="ms-2">4.6</span>
+                    </p>
+                    <p class="card-text price text-primary fw-semibold">£39.99</p>
+                </div>
+                <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+                    <button class="btn btn-outline-secondary select-btn">Select</button>
+                    <button class="btn btn-primary buy-btn">Buy</button>
+                    <button class="btn btn-info" data-bs-toggle="modal"
+                        data-bs-target="#descModalPragmaticProgrammer">
+                        Description
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-img-container">
+                    <img src="images/book8.jpg" data-full="images/book8.jpg"
+                        alt="Sapiens: A Brief History of Humankind" class="card-img-top book-cover" />
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Sapiens: A Brief History of Humankind</h5>
+                    <p class="card-text"><strong>Author:</strong> Yuval Noah Harari</p>
+                    <p class="card-text"><strong>Genre:</strong> History</p>
+                    <p class="card-text"><strong>Format:</strong> e-Book / Physical</p>
+                    <p class="card-text rating">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i>
+                        <span class="ms-2">4.3</span>
+                    </p>
+                    <p class="card-text price text-primary fw-semibold">£18.00</p>
+                </div>
+                <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+                    <button class="btn btn-outline-secondary select-btn">Select</button>
+                    <button class="btn btn-primary buy-btn">Buy</button>
+                    <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descModalSapiens">
+                        Description
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-img-container">
+                    <img src="images/book9.jpg" data-full="images/book9.jpg" alt="Atomic Habits"
+                        class="card-img-top book-cover" />
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Atomic Habits</h5>
+                    <p class="card-text"><strong>Author:</strong> James Clear</p>
+                    <p class="card-text"><strong>Genre:</strong> Self-Help</p>
+                    <p class="card-text"><strong>Format:</strong> e-Book / Physical</p>
+                    <p class="card-text rating">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-half"></i>
+                        <span class="ms-2">4.8</span>
+                    </p>
+                    <p class="card-text price text-primary fw-semibold">£16.00</p>
+                </div>
+                <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+                    <button class="btn btn-outline-secondary select-btn">Select</button>
+                    <button class="btn btn-primary buy-btn">Buy</button>
+                    <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descModalAtomicHabits">
+                        Description
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<!-- IMAGE MODAL -->
+<div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0">
+            <div class="modal-body p-0">
+                <img id="modalImage" src="" alt="" class="img-fluid w-100" />
+            </div>
+            <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal"
+                aria-label="Close"></button>
+        </div>
+    </div>
+</div>
+<!-- The Time Machine -->
+<div class="modal fade" id="descModalTimeMachine" tabindex="-1" aria-labelledby="descModalTimeMachineLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="descModalTimeMachineLabel">The Time Machine</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    H. G. Wells’s <strong>The Time Machine</strong>, first published in 1895,
+                    is often hailed as the grandfather of modern science fiction. The novella
+                    follows an unnamed Victorian scientist—simply called the Time Traveller—
+                    who invents a device that allows him to journey through time. After
+                    traveling far into the year 802,701, he encounters the gentle Eloi,
+                    a childlike race living amid the ruins of civilization, and the
+                    subterranean Morlocks, grotesque creatures who prey upon them. Through
+                    this stark future, Wells explores the dangers of industrialization and
+                    social stratification, projecting contemporary class divisions into a
+                    terrifying post-apocalyptic world. Beyond inventing the very term “time
+                    machine,” Wells probes questions of human progress, destiny, and the
+                    unforeseen consequences of unchecked technological ambition.
+                    :contentReference[oaicite:0]{index=0}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Pride and Prejudice -->
+<div class="modal fade" id="descModalPridePrejudice" tabindex="-1" aria-labelledby="descModalPridePrejudiceLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="descModalPridePrejudiceLabel">Pride and Prejudice</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Jane Austen’s <strong>Pride and Prejudice</strong>, published in 1813,
+                    is a sparkling comedy of manners that also offers sharp social criticism.
+                    It centers on the intelligent and spirited Elizabeth Bennet, one of five
+                    sisters in a family of modest means, and her evolving relationship with
+                    the proud Mr. Darcy. When Elizabeth first meets Darcy, his reserve and
+                    perceived arrogance wound her pride; she likewise rejects his initial
+                    proposal. Yet through a series of encounters—family crises, societal
+                    expectations, and revelations of character—both learn to overcome their
+                    prejudices and misjudgments. Austen’s novel deftly examines the limited
+                    opportunities for women, the importance of reputation, and the gulf
+                    between appearance and reality in Regency England. Its wit, memorable
+                    characters, and timeless exploration of love and class continue to
+                    enchant readers worldwide. :contentReference[oaicite:1]{index=1}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Clean Code -->
+<div class="modal fade" id="descModalCleanCode" tabindex="-1" aria-labelledby="descModalCleanCodeLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="descModalCleanCodeLabel">Clean Code</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    In <strong>Clean Code: A Handbook of Agile Software Craftsmanship</strong>,
+                    Robert C. Martin presents a rigorous approach to writing software that is
+                    easy to read, understand, and maintain. Through real‐world examples and
+                    detailed case studies, Martin shows how poor naming, disorganized logic,
+                    and lack of testing can lead to code that is fragile and costly to evolve.
+                    He distills his experience into a set of principles and best practices:
+                    choosing meaningful names, following the Single Responsibility Principle,
+                    minimizing dependencies, and keeping functions small and focused. Each
+                    chapter ends with “Smells and Heuristics”—checklists of warning signs
+                    and refactoring strategies—empowering developers to transform “bad” code
+                    into “clean” code. This book has become a cornerstone reference for
+                    anyone committed to writing high‐quality, sustainable software.
+                    :contentReference[oaicite:2]{index=2}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 1984 -->
+<div class="modal fade" id="descModal1984" tabindex="-1" aria-labelledby="descModal1984Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="descModal1984Label">1984</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    George Orwell’s <strong>Nineteen Eighty-Four</strong>, published in 1949,
+                    is a chilling vision of a totalitarian future in which the Party—
+                    personified by the omnipresent Big Brother—wields absolute control
+                    over truth, language, and even thought. The protagonist, Winston Smith,
+                    works at the Ministry of Truth, rewriting history to fit Party doctrine.
+                    Haunted by memories of a freer past, he begins a clandestine affair
+                    with Julia and dares to dream of rebellion. Yet the Ingsoc regime’s
+                    Thought Police employ psychological torture, “doublethink,” and the
+                    dreaded Room 101 to crush dissent. Orwell’s novel introduced concepts
+                    like “Newspeak” and serves as an enduring warning about surveillance,
+                    propaganda, and the fragility of human freedom under oppressive
+                    bureaucracies. :contentReference[oaicite:3]{index=3}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- To Kill a Mockingbird -->
+<div class="modal fade" id="descModalToKillAMockingbird" tabindex="-1"
+    aria-labelledby="descModalToKillAMockingbirdLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="descModalToKillAMockingbirdLabel">To Kill a Mockingbird</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    Harper Lee’s <strong>To Kill a Mockingbird</strong>, published in 1960, is
+                    a poignant coming-of-age novel set in the Depression-era American South.
+                    Narrated by Scout Finch, it chronicles her father Atticus’s courageous
+                    defense of Tom Robinson, a Black man falsely accused of raping a white
+                    woman. Through Scout’s eyes, the novel explores entrenched racism,
+                    moral integrity, and the loss of innocence. Atticus stands as a moral
+                    beacon, teaching his children empathy by urging them to “climb into
+                    another person’s skin and walk around in it.” The story also portrays
+                    the mysterious neighbor Boo Radley, challenging societal judgments
+                    about ostracism and compassion. Winner of the Pulitzer Prize, Lee’s
+                    masterpiece remains a staple of American literature and a powerful
+                    commentary on justice and human dignity. :contentReference[oaicite:4]{index=4}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- The Hobbit -->
+<div class="modal fade" id="descModalHobbit" tabindex="-1" aria-labelledby="descModalHobbitLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="descModalHobbitLabel">The Hobbit</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    J.R.R. Tolkien’s <strong>The Hobbit</strong> is the enchanting tale of
+                    Bilbo Baggins, a comfort-loving hobbit who is reluctantly swept into
+                    an epic quest by the wizard Gandalf and a company of dwarves. Their
+                    mission: to reclaim the Lonely Mountain and its treasure from the
+                    fearsome dragon Smaug. Along the way, Bilbo discovers courage and
+                    cunning he never knew he possessed—especially when he encounters the
+                    creature Gollum and acquires a mysterious ring that grants invisibility.
+                    Written in 1937, The Hobbit combines whimsy and peril, exploring themes
+                    of heroism, friendship, and the conflict between greed and generosity.
+                    Its irresistible blend of adventure and world-building laid the
+                    groundwork for Tolkien’s later epic, The Lord of the Rings.
+                    :contentReference[oaicite:5]{index=5}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- The Pragmatic Programmer -->
+<div class="modal fade" id="descModalPragmaticProgrammer" tabindex="-1"
+    aria-labelledby="descModalPragmaticProgrammerLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="descModalPragmaticProgrammerLabel">The Pragmatic Programmer</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    <strong>The Pragmatic Programmer: From Journeyman to Master</strong> by
+                    Andrew Hunt and David Thomas (1999) is a seminal guide to software
+                    craftsmanship. Packed with practical advice, it encourages developers to
+                    take responsibility for their code, to “think about your work and your
+                    approach,” and to cultivate habits that lead to robust, maintainable
+                    systems. Core principles include DRY (Don’t Repeat Yourself), orthogonality
+                    (keeping systems loosely coupled), and the tracer bullet approach (iterative
+                    prototyping). The book’s tips range from “rubber duck debugging” to rigorous
+                    version control, emphasizing continuous learning and pragmatic thinking.
+                    Now in its 20th-anniversary edition, it remains a fixture on every developer’s
+                    bookshelf and a standard text in countless university courses.
+                    :contentReference[oaicite:6]{index=6}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Sapiens: A Brief History of Humankind -->
+<div class="modal fade" id="descModalSapiens" tabindex="-1" aria-labelledby="descModalSapiensLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="descModalSapiensLabel">Sapiens: A Brief History of Humankind</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    In <strong>Sapiens: A Brief History of Humankind</strong>, historian Yuval Noah
+                    Harari traces the evolution of Homo sapiens from obscure foragers to rulers
+                    of the world. Published in Hebrew in 2011 and English in 2014, the book
+                    synthesizes archaeology, biology, anthropology, and economics to explain how
+                    cognitive revolutions gave rise to language and myth, how agricultural
+                    practices forged hierarchical societies, and how shared beliefs—money,
+                    religion, nations—enable large-scale cooperation. Harari also examines
+                    the Scientific and Industrial Revolutions, questioning whether our
+                    technological progress has truly improved human happiness. Provocative
+                    and accessible, Sapiens challenges readers to rethink accepted histories
+                    and consider the future trajectory of our species. :contentReference[oaicite:7]{index=7}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Atomic Habits -->
+<div class="modal fade" id="descModalAtomicHabits" tabindex="-1" aria-labelledby="descModalAtomicHabitsLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="descModalAtomicHabitsLabel">Atomic Habits</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    James Clear’s <strong>Atomic Habits</strong> is a #1 New York Times
+                    bestseller that reveals how tiny, 1% daily improvements compound into
+                    remarkable personal and professional growth. Clear distills decades of
+                    research in psychology and neuroscience into the Four Laws of Behavior
+                    Change: make habits obvious, attractive, easy, and satisfying. Through
+                    compelling stories—from Olympic athletes to leading artists—he shows how
+                    environment design, feedback loops, and identity shifts can help us
+                    build good habits and break bad ones. Clear emphasizes that success is
+                    the product of systems, not goals alone, and offers practical strategies
+                    like habit stacking and temptation bundling to ensure consistency. Its
+                    clear framework and actionable advice have made Atomic Habits a must-read
+                    guide for anyone aiming to transform incremental actions into lasting
+                    success. :contentReference[oaicite:8]{index=8}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+  <!-- footer sec start -->
+
+  <!-- footer sec start -->
+<hr/>
+ 
+<footer>
+  <div class="container-fluid footer_sec" data-aos="fade-in">
+    <div class="row">
+      <div class="col-11 col-md-10 mx-auto">
+        <div class="row">
+          <div class="col-md-6 col-11 pr-5 mb-3">
+            <li>
+              <br>
+              <br>
+              <a href="index.html">
+                <figure>
+                  <img src="images/ChatGPT Image May 6, 2025, 06_39_23 AM.png" alt="" /> 
+                </figure>
+              </a>
+            </li>
+            <br>
+          
+          </div>
+
+          <div class="col-md-3 col-11">
+            <ul>
+              <li>
+                <h5>QUICK LINKS</h5>
+              </li>
+              <div class="row ql-row">
+                <div class="column ql-col">
+                  <li><a href="./index.html">Home</a></li>
+                  <li><a href="./news.html">News</a></li>
+                  <li><a href="./blogs.html">Blogs</a></li>
+                  <li><a href="./research.html">Research</a></li>
+                </div>
+                <div class="column ql-col">
+                  <li><a href="./contactus.html">Books</a></li>
+                  <li><a href="./contactus.html">Contact</a></li>
+                 
+                </div>
+              </div>
+
+            </ul>
+          </div>
+
+          <div class="col-md-3 col-11">
+            <ul>
+              <li>
+                <h5>Contact</h5>
+              </li>
+              <li>
+                <span>Canterbury Christ Chruch University, Kent</span>
+              </li>
+              <!-- <li>
+                <span>Regional Plan 9, Multan, Pakistan</span>
+              </li> -->
+              <li>
+                <span>Software Technology Park, Hagenberg, Austria</span>
+              </li>
+              <li>
+                <span>Email: </span><a href="contact@goddard.ml">contact@eon.ml</a>
+              </li>
+              <li><span>Phone: </span><a href="https://wa.me/4368860567729?text=Thank%20you%20for%20contacting%20us" target="_blank">+44 778 60567729</a></li>
+              <li>
+                <a href="https://www.facebook.com/Goddard-AGI-103205568499831" target="blank"><i
+                    class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com/GoddardAGI?s=08" target="blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/company/goddard-agi" target="blank"><i
+                    class="fab fa-linkedin-in"></i></a>
+              </li>
+            </ul>
+          </div>
+          <div class="row copyright_text">
+            <p>© 2025 <span>Eon-Library</span> All Rights Reserved.</p>
+          </div>
+     
+        </div>
+
+   
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- footer sec end -->
+  <!-- footer sec end -->
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+    integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+    integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+    crossorigin="anonymous"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+    integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+    crossorigin="anonymous"></script>
+
+  <script type="text/javascript" src="js/particles.min.js"></script>
+  <script type="text/javascript" src="js/custom.js"></script>
+  <!-- <script type="text/javascript" src="js/index.js"></script> -->
+
+  <!-- Option 1: jQuery and Bootstrap Bundle (includes Popper) -->
+  <!-- <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script> -->
+
+  <!-- our aws data -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1500,
+    });
+  </script>
+ <!-- BOOTSTRAP JS BUNDLE -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+ <!-- CUSTOM JS -->
+ <script src="js/main.js"></script>
+</body>
+
+</html>

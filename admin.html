@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Admin Dashboard – LibraryApp</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    rel="stylesheet"
+  />
+
+  <!-- Custom CSS -->
+  <link href="css/styles.css" rel="stylesheet"/>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">LibraryApp</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="books.html">Frontend</a></li>
+          <li class="nav-item">
+            <a class="nav-link active" href="admin.html">Admin</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="container my-5 flex-fill">
+    <h1 class="mb-4 text-center">Admin Dashboard</h1>
+
+    <!-- SUMMARY CARDS -->
+    <div class="row mb-5">
+      <div class="col-md-4">
+        <div class="card card-stat text-white bg-info mb-3">
+          <div class="card-body">
+            <h3 id="statBooks">9</h3>
+            <p class="mb-0">Total Books</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-stat text-white bg-success mb-3">
+          <div class="card-body">
+            <h3 id="statAudio">5</h3>
+            <p class="mb-0">Total Audiobooks</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-stat text-white bg-warning mb-3">
+          <div class="card-body">
+            <h3 id="statArchives">12</h3>
+            <p class="mb-0">Total Archives</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <ul class="nav nav-tabs" id="adminTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="books-tab" data-bs-toggle="tab"
+                data-bs-target="#booksPane" type="button" role="tab">
+          Books
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="audio-tab" data-bs-toggle="tab"
+                data-bs-target="#audioPane" type="button" role="tab">
+          Audiobooks
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="archives-tab" data-bs-toggle="tab"
+                data-bs-target="#archivesPane" type="button" role="tab">
+          Archives
+        </button>
+      </li>
+    </ul>
+    <div class="tab-content mt-4" id="adminTabContent">
+
+      <!-- BOOKS TAB -->
+   <!-- BOOKS TAB -->
+   <div class="tab-pane fade show active" id="booksPane" role="tabpanel">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h4>Manage Books</h4>
+      <button class="btn btn-success" data-bs-toggle="modal"
+              data-bs-target="#itemModal" data-type="book">
+        <i class="bi bi-plus-lg"></i> Add Book
+      </button>
+    </div>
+    <div class="table-responsive">
+      <table class="table table-striped" id="booksTable">
+        <thead class="table-light">
+          <tr>
+            <th>#</th><th>Title</th><th>Author</th><th>Genre</th>
+            <th>Format</th><th>Price</th><th>Rating</th><th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- 1 -->
+          <tr>
+            <td>1</td>
+            <td>The Time Machine</td>
+            <td>H. G. Wells</td>
+            <td>Science Fiction</td>
+            <td>e-Book / Physical</td>
+            <td>Free</td>
+            <td>4.5</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 2 -->
+          <tr>
+            <td>2</td>
+            <td>Pride and Prejudice</td>
+            <td>Jane Austen</td>
+            <td>Classic Romance</td>
+            <td>Physical</td>
+            <td>$9.99</td>
+            <td>4.0</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 3 -->
+          <tr>
+            <td>3</td>
+            <td>Clean Code</td>
+            <td>Robert C. Martin</td>
+            <td>Software Engineering</td>
+            <td>e-Book</td>
+            <td>$24.99</td>
+            <td>5.0</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 4 -->
+          <tr>
+            <td>4</td>
+            <td>1984</td>
+            <td>George Orwell</td>
+            <td>Dystopian</td>
+            <td>e-Book / Physical</td>
+            <td>Free</td>
+            <td>4.2</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 5 -->
+          <tr>
+            <td>5</td>
+            <td>To Kill a Mockingbird</td>
+            <td>Harper Lee</td>
+            <td>Classic Fiction</td>
+            <td>Physical</td>
+            <td>$12.99</td>
+            <td>4.8</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 6 -->
+          <tr>
+            <td>6</td>
+            <td>The Hobbit</td>
+            <td>J.R.R. Tolkien</td>
+            <td>Fantasy</td>
+            <td>Physical</td>
+            <td>$15.99</td>
+            <td>4.7</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 7 -->
+          <tr>
+            <td>7</td>
+            <td>The Pragmatic Programmer</td>
+            <td>Andrew Hunt & David Thomas</td>
+            <td>Software Development</td>
+            <td>e-Book / Physical</td>
+            <td>$39.99</td>
+            <td>4.6</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 8 -->
+          <tr>
+            <td>8</td>
+            <td>Sapiens: A Brief History of Humankind</td>
+            <td>Yuval Noah Harari</td>
+            <td>History</td>
+            <td>e-Book / Physical</td>
+            <td>$18.00</td>
+            <td>4.3</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 9 -->
+          <tr>
+            <td>9</td>
+            <td>Atomic Habits</td>
+            <td>James Clear</td>
+            <td>Self-Help</td>
+            <td>e-Book / Physical</td>
+            <td>$16.00</td>
+            <td>4.8</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- AUDIOBOOKS TAB -->
+  <div class="tab-pane fade" id="audioPane" role="tabpanel">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h4>Manage Audiobooks</h4>
+      <button class="btn btn-success" data-bs-toggle="modal"
+              data-bs-target="#itemModal" data-type="audio">
+        <i class="bi bi-plus-lg"></i> Add Audiobook
+      </button>
+    </div>
+    <div class="table-responsive">
+      <table class="table table-striped" id="audioTable">
+        <thead class="table-light">
+          <tr>
+            <th>#</th><th>Title</th><th>Author</th>
+            <th>Duration</th><th>Price</th><th>Rating</th><th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- 1 -->
+          <tr>
+            <td>1</td>
+            <td>The Hobbit (Audio)</td>
+            <td>J.R.R. Tolkien</td>
+            <td>11h 32m</td>
+            <td>Free</td>
+            <td>4.7</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 2 -->
+          <tr>
+            <td>2</td>
+            <td>Becoming</td>
+            <td>Michelle Obama</td>
+            <td>19h 03m</td>
+            <td>$14.99</td>
+            <td>4.0</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 3 -->
+          <tr>
+            <td>3</td>
+            <td>Educated</td>
+            <td>Tara Westover</td>
+            <td>12h 10m</td>
+            <td>$11.99</td>
+            <td>4.5</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 4 -->
+          <tr>
+            <td>4</td>
+            <td>1984 (Audio)</td>
+            <td>George Orwell</td>
+            <td>11h 22m</td>
+            <td>Free</td>
+            <td>4.2</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 5 -->
+          <tr>
+            <td>5</td>
+            <td>The Alchemist</td>
+            <td>Paulo Coelho</td>
+            <td>4h 00m</td>
+            <td>$7.99</td>
+            <td>4.0</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 6 -->
+          <tr>
+            <td>6</td>
+            <td>Sapiens: A Brief History of Humankind</td>
+            <td>Yuval Noah Harari</td>
+            <td>15h 20m</td>
+            <td>$18.00</td>
+            <td>4.3</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 7 -->
+          <tr>
+            <td>7</td>
+            <td>Frankenstein</td>
+            <td>Mary Shelley</td>
+            <td>7h 15m</td>
+            <td>Free</td>
+            <td>4.1</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 8 -->
+          <tr>
+            <td>8</td>
+            <td>The Four Agreements</td>
+            <td>Don Miguel Ruiz</td>
+            <td>2h 17m</td>
+            <td>$4.99</td>
+            <td>4.6</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+          <!-- 9 -->
+          <tr>
+            <td>9</td>
+            <td>Atomic Habits</td>
+            <td>James Clear</td>
+            <td>5h 35m</td>
+            <td>$16.00</td>
+            <td>4.8</td>
+            <td>
+              <button class="btn btn-sm btn-primary edit-btn" 
+                      data-bs-toggle="modal" data-bs-target="#itemModal">
+                Edit
+              </button>
+              <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+      <!-- ARCHIVES TAB -->
+      <div class="tab-pane fade" id="archivesPane" role="tabpanel">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h4>Manage Archives</h4>
+          <button class="btn btn-success" data-bs-toggle="modal"
+                  data-bs-target="#itemModal" data-type="archive">
+            <i class="bi bi-plus-lg"></i> Add Archive
+          </button>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-striped" id="archiveTable">
+            <thead class="table-light">
+              <tr>
+                <th>#</th>
+                <th>Title</th>
+                <th>Type</th>
+                <th>Date</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- sample -->
+              <tr>
+                <td>1</td>
+                <td>NY Times – April 2025</td>
+                <td>Newspaper</td>
+                <td>2025-04-01</td>
+                <td>
+                  <button class="btn btn-sm btn-primary edit-btn">Edit</button>
+                  <button class="btn btn-sm btn-danger delete-btn">Delete</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ITEM MODAL (Add / Edit) -->
+  <div class="modal fade" id="itemModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <form id="itemForm">
+          <div class="modal-header">
+            <h5 class="modal-title">Add / Edit Item</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <!-- hidden field to track type & editing row -->
+            <input type="hidden" name="type" />
+            <input type="hidden" name="rowIndex" />
+
+            <!-- Common Fields -->
+            <div class="mb-3">
+              <label class="form-label">Title</label>
+              <input name="title" class="form-control" required/>
+            </div>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Author / Source</label>
+                <input name="author" class="form-control"/>
+              </div>
+              <div class="col-md-3 mb-3">
+                <label class="form-label">Genre / Type</label>
+                <input name="genre" class="form-control"/>
+              </div>
+              <div class="col-md-3 mb-3">
+                <label class="form-label">Price</label>
+                <input name="price" class="form-control"/>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Additional Details</label>
+              <input name="extra" class="form-control" placeholder="e.g. Format, Duration, Date"/>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Rating</label>
+              <input name="rating" type="number" min="0" max="5" step="0.1" class="form-control"/>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary"
+                    data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-light text-center py-3 mt-auto">
+    <div class="container">&copy; 2025 LibraryApp. All rights reserved.</div>
+  </footer>
+
+  <!-- BOOTSTRAP JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/admin.js"></script>
+</body>
+</html>

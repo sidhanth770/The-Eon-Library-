@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+
+  <link rel="icon" href="./images/newlogo.svg" type="image/gif" sizes="32x32">
+   <!-- Google Fonts -->
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+
+   <!-- Bootstrap CSS -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+   <!-- Bootstrap Icons -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Bootstrap CSS -->
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.1/css/all.css"
+    integrity="sha384-vp86vTRFVJgpjF9jiIGPEEqYqlDwgyBgEF109VFjmqGmIY/Y4HV4d3Gp2irVfcrp" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous" />
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous"> -->
+
+
+  <link rel="stylesheet" href="style/footer.css" />
+  <link rel="stylesheet" href="style/header-otherpages.css">
+  <link rel="stylesheet" href="style/research.css">
+
+  <link rel="icon" href="images/newlogob.svg" type="image/x-icon" />
+  <title> Books</title>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+<body>
+  <!-- header sec start -->
+  <header class="header">
+    <div class="container-fluid mx-auto navbar_container">
+      <div class="row" id="nav">
+        <div class="col-md-10 col-11 mx-auto">
+          <nav class="navbar navbar-expand-lg navbar-light">
+           <a class="navbar-brand" href="index.html"><img src="images/logo.png" class="img-fluid" alt="Logo" /></a> 
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav ml-auto">
+                <li class="nav-item ">
+                  <a class="nav-link" href="./index.html">home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="./news.html">news</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="./blogs.html">blogs</a>
+                </li>
+                <li class="nav-item ">
+                  <a class="nav-link" href="./research.html">research</a>
+                </li>
+                <li class="nav-item active">
+                  <a class="nav-link" href="books.html">books</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="contactus.html">contact us</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- header sec end     -->
+
+  <main class="container my-5 flex-fill">
+    <h1 class="mb-4 text-center">Audio Books Collection</h1>
+
+    <!-- FILTERS -->
+    <div class="text-center mb-4" id="filters">
+        <button ><a class="nav-link" href="books.html">Books</a></button>
+        <button class="btn btn-sm  me-2" data-filter="free">
+          Free
+        </button>
+        <button class="btn btn-sm " data-filter="paid">
+          Paid
+        </button>
+      </div>
+  
+      <!-- AUDIO GRID -->
+      <div class="row g-4" id="audioGrid">
+        <!-- Audiobook 1 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="free">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-container">
+              <img src="images/audio1.jpg" data-full="images/audio1.jpg" alt="The Hobbit (Audio)"
+                class="card-img-top audio-cover book-cover" />
+              <span class="play-icon">
+                <i class="bi bi-play-circle-fill"></i>
+              </span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">The Hobbit</h5>
+              <p class="card-text mb-1"><strong>Author:</strong> J.R.R. Tolkien</p>
+              <p class="card-text mb-1"><strong>Narrator:</strong> Andy Serkis</p>
+              <p class="card-text mb-1"><strong>Duration:</strong> 11h 32m</p>
+              <p class="card-text rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+                <span class="ms-2">4.7</span>
+              </p>
+              <p class="card-text price text-primary fw-semibold">Free</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+              <button class="btn btn-outline-secondary select-btn">Select</button>
+              <button class="btn btn-primary buy-btn">Buy</button>
+              <!-- New description button -->
+              <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descriptionModalHobbit">
+                Description
+              </button>
+  
+            </div>
+          </div>
+        </div>
+  
+        <!-- Audiobook 2 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-container">
+              <img src="images/audio2.jpg" data-full="images/audio2.jpg" alt="Becoming (Audio)"
+                class="card-img-top audio-cover book-cover" />
+              <span class="play-icon">
+                <i class="bi bi-play-circle-fill"></i>
+              </span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Becoming</h5>
+              <p class="card-text mb-1"><strong>Author:</strong> Michelle Obama</p>
+              <p class="card-text mb-1"><strong>Narrator:</strong> Michelle Obama</p>
+              <p class="card-text mb-1"><strong>Duration:</strong> 19h 3m</p>
+              <p class="card-text rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star"></i>
+                <span class="ms-2">4.0</span>
+              </p>
+              <p class="card-text price text-primary fw-semibold">£14.99</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+              <button class="btn btn-outline-secondary select-btn">Select</button>
+              <button class="btn btn-primary buy-btn">Buy</button>
+              <!-- New description button -->
+              <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descriptionModalBecoming">
+                Description
+              </button>
+  
+            </div>
+          </div>
+        </div>
+  
+        <!-- Audiobook 3 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-container">
+              <img src="images/audio3.jpg" data-full="images/audio3.jpg" alt="Educated (Audio)"
+                class="card-img-top audio-cover book-cover" />
+              <span class="play-icon">
+                <i class="bi bi-play-circle-fill"></i>
+              </span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Educated</h5>
+              <p class="card-text mb-1"><strong>Author:</strong> Tara Westover</p>
+              <p class="card-text mb-1"><strong>Narrator:</strong> Julia Whelan</p>
+              <p class="card-text mb-1"><strong>Duration:</strong> 12h 10m</p>
+              <p class="card-text rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+                <span class="ms-2">4.5</span>
+              </p>
+              <p class="card-text price text-primary fw-semibold">£11.99</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+              <button class="btn btn-outline-secondary select-btn">Select</button>
+              <button class="btn btn-primary buy-btn">Buy</button>
+              <!-- New description button -->
+              <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descriptionModalEducated">
+                Description
+              </button>
+  
+            </div>
+          </div>
+        </div>
+  
+        <!-- Audiobook 4 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="free">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-container">
+              <img src="images/audio4.jpg" data-full="images/audio4.jpg" alt="1984 (Audio)"
+                class="card-img-top audio-cover book-cover" />
+              <span class="play-icon">
+                <i class="bi bi-play-circle-fill"></i>
+              </span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">1984</h5>
+              <p class="card-text mb-1"><strong>Author:</strong> George Orwell</p>
+              <p class="card-text mb-1"><strong>Narrator:</strong> Simon Prebble</p>
+              <p class="card-text mb-1"><strong>Duration:</strong> 11h 22m</p>
+              <p class="card-text rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                <i class="bi bi-star"></i>
+                <span class="ms-2">4.2</span>
+              </p>
+              <p class="card-text price text-primary fw-semibold">Free</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+              <button class="btn btn-outline-secondary select-btn">Select</button>
+              <button class="btn btn-primary buy-btn">Buy</button>
+                <!-- New description button -->
+                <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descriptionModal1984">
+                  Description
+                </button>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Audiobook 5 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-container">
+              <img src="images/audio5.jpg" data-full="images/audio5.jpg" alt="The Alchemist (Audio)"
+                class="card-img-top audio-cover book-cover" />
+              <span class="play-icon">
+                <i class="bi bi-play-circle-fill"></i>
+              </span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">The Alchemist</h5>
+              <p class="card-text mb-1"><strong>Author:</strong> Paulo Coelho</p>
+              <p class="card-text mb-1"><strong>Narrator:</strong> Jeremy Irons</p>
+              <p class="card-text mb-1"><strong>Duration:</strong> 4h 0m</p>
+              <p class="card-text rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star"></i>
+                <span class="ms-2">4.0</span>
+              </p>
+              <p class="card-text price text-primary fw-semibold">£7.99</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+              <button class="btn btn-outline-secondary select-btn">Select</button>
+              <button class="btn btn-primary buy-btn">Buy</button>
+              <!-- New description button -->
+              <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descriptionModalAlchemist">
+                Description
+              </button>
+  
+            </div>
+          </div>
+        </div>
+  
+        <!-- Audiobook 6 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-container">
+              <img src="images/audio6.jpg" data-full="images/audio6.jpg" alt="Sapiens (Audio)"
+                class="card-img-top audio-cover book-cover" />
+              <span class="play-icon">
+                <i class="bi bi-play-circle-fill"></i>
+              </span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Sapiens: A Brief History of Humankind</h5>
+              <p class="card-text mb-1"><strong>Author:</strong> Yuval Noah Harari</p>
+              <p class="card-text mb-1"><strong>Narrator:</strong> Derek Perkins</p>
+              <p class="card-text mb-1"><strong>Duration:</strong> 15h 20m</p>
+              <p class="card-text rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                <i class="bi bi-star"></i>
+                <span class="ms-2">4.3</span>
+              </p>
+              <p class="card-text price text-primary fw-semibold">£18.00</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+              <button class="btn btn-outline-secondary select-btn">Select</button>
+              <button class="btn btn-primary buy-btn">Buy</button>
+              <!-- New description button -->
+              <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descriptionModalSapiens">
+                Description
+              </button>
+  
+            </div>
+          </div>
+        </div>
+  
+        <!-- Audiobook 7 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="free">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-container">
+              <img src="images/audio7.jpg" data-full="images/audio7.jpg" alt="Frankenstein (Audio)"
+                class="card-img-top audio-cover book-cover" />
+              <span class="play-icon">
+                <i class="bi bi-play-circle-fill"></i>
+              </span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Frankenstein</h5>
+              <p class="card-text mb-1"><strong>Author:</strong> Mary Shelley</p>
+              <p class="card-text mb-1"><strong>Narrator:</strong> Jim Weiss</p>
+              <p class="card-text mb-1"><strong>Duration:</strong> 7h 15m</p>
+              <p class="card-text rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                <i class="bi bi-star"></i>
+                <span class="ms-2">4.1</span>
+              </p>
+              <p class="card-text price text-primary fw-semibold">Free</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+              <button class="btn btn-outline-secondary select-btn">Select</button>
+              <button class="btn btn-primary buy-btn">Buy</button>
+              <!-- New description button -->
+              <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descriptionModalFrankenstein">
+                Description
+              </button>
+  
+            </div>
+          </div>
+        </div>
+  
+        <!-- Audiobook 8 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-container">
+              <img src="images/audio8.jpg" data-full="images/audio8.jpg" alt="The Four Agreements (Audio)"
+                class="card-img-top audio-cover book-cover" />
+              <span class="play-icon">
+                <i class="bi bi-play-circle-fill"></i>
+              </span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">The Four Agreements</h5>
+              <p class="card-text mb-1"><strong>Author:</strong> Don Miguel Ruiz</p>
+              <p class="card-text mb-1"><strong>Narrator:</strong> Peter Coyote</p>
+              <p class="card-text mb-1"><strong>Duration:</strong> 2h 17m</p>
+              <p class="card-text rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+                <span class="ms-2">4.6</span>
+              </p>
+              <p class="card-text price text-primary fw-semibold">£4.99</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+              <button class="btn btn-outline-secondary select-btn">Select</button>
+              <button class="btn btn-primary buy-btn">Buy</button>
+              <!-- New description button -->
+              <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descriptionModalFourAgreements">
+                Description
+              </button>
+  
+            </div>
+          </div>
+        </div>
+  
+        <!-- Audiobook 9 -->
+        <div class="col-sm-6 col-lg-4 book-item" data-type="paid">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-img-container">
+              <img src="images/audio9.jpg" data-full="images/audio9.jpg" alt="Atomic Habits (Audio)"
+                class="card-img-top audio-cover book-cover" />
+              <span class="play-icon">
+                <i class="bi bi-play-circle-fill"></i>
+              </span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Atomic Habits</h5>
+              <p class="card-text mb-1"><strong>Author:</strong> James Clear</p>
+              <p class="card-text mb-1"><strong>Narrator:</strong> James Clear</p>
+              <p class="card-text mb-1"><strong>Duration:</strong> 5h 35m</p>
+              <p class="card-text rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+                <span class="ms-2">4.8</span>
+              </p>
+              <p class="card-text price text-primary fw-semibold">£16.00</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
+              <button class="btn btn-outline-secondary select-btn">Select</button>
+              <button class="btn btn-primary buy-btn">Buy</button>
+              <!-- New description button -->
+              <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#descriptionModalAtomicHabits">
+                Description
+              </button>
+  
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  
+    <!-- IMAGE MODAL -->
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0">
+          <div class="modal-body p-0">
+            <img id="modalImage" src="" alt="" class="img-fluid w-100" />
+          </div>
+          <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal"
+            aria-label="Close"></button>
+        </div>
+      </div>
+    </div>
+  
+    <!-- After </main>, add all the description modals: -->
+  
+    <!-- The Hobbit -->
+    <div class="modal fade" id="descriptionModalHobbit" tabindex="-1" aria-labelledby="descriptionModalHobbitLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="descriptionModalHobbitLabel">
+              The Hobbit
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>The Hobbit, or There and Back Again</strong> is a
+              classic children’s fantasy novel by J.R.R. Tolkien that has
+              captivated readers since its 1937 publication. Set in the
+              richly imagined world of Middle-earth, it follows the mild-
+              mannered hobbit Bilbo Baggins, who is swept from his
+              comfortable home into an epic quest alongside the wizard
+              Gandalf and thirteen dwarves. Their goal is to reclaim the
+              dwarves’ lost kingdom and treasure from the fearsome dragon
+              Smaug. Along the way, Bilbo discovers his own courage,
+              resourcefulness, and sense of adventure—most notably when he
+              encounters the creature Gollum and acquires a magical ring.
+              The novel blends whimsy and heroism, culminating in the
+              Battle of Five Armies, and explores themes of personal growth,
+              loyalty, and the clash between good and evil. Its enduring
+              popularity spawned numerous stage, film, and game adaptations
+              and laid the groundwork for Tolkien’s later masterpiece,
+              <em>The Lord of the Rings</em>. :contentReference[oaicite:0]{index=0}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Becoming -->
+    <div class="modal fade" id="descriptionModalBecoming" tabindex="-1" aria-labelledby="descriptionModalBecomingLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="descriptionModalBecomingLabel">
+              Becoming
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Becoming</strong> is the deeply personal memoir of former
+              First Lady Michelle Obama, published in 2018. In over 400 pages,
+              she recounts her humble Chicago upbringing, the challenges and
+              triumphs of her education at Princeton and Harvard Law School,
+              and her professional journey from community organizer to
+              powerhouse attorney. Michelle shares candid reflections on
+              balancing career and motherhood, her marriage to Barack Obama,
+              and the six years she spent in the White House. She offers
+              insights into the public health campaigns she championed,
+              including Let’s Move! and Reach Higher, and the importance of
+              using her platform to empower girls and women globally. Written
+              with warmth and honesty, <em>Becoming</em> is not just a
+              political memoir but a universal story about finding one’s
+              voice, resilience in the face of setbacks, and the ongoing
+              quest to define success on one’s own terms. :contentReference[oaicite:1]{index=1}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Educated -->
+    <div class="modal fade" id="descriptionModalEducated" tabindex="-1" aria-labelledby="descriptionModalEducatedLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="descriptionModalEducatedLabel">
+              Educated
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Educated</strong> is Tara Westover’s 2018 memoir that
+              chronicles her extraordinary journey from a survivalist family
+              in rural Idaho to earning a PhD in history at Cambridge
+              University. Raised without formal schooling and subject to her
+              father’s strict and often dangerous beliefs, Westover taught
+              herself enough mathematics and grammar to pass the ACT and gain
+              admission to Brigham Young University at age 17. There, she
+              confronted the realities of a world vastly different from her
+              upbringing, struggled with the tension between loyalty to her
+              family and pursuit of knowledge, and ultimately found her own
+              identity through education. The memoir explores themes of
+              memory, self-invention, and the transformative power of
+              learning, as Westover questions her upbringing and rebuilds
+              her understanding of reality—sometimes at great personal cost.
+              :contentReference[oaicite:2]{index=2}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- 1984 -->
+    <div class="modal fade" id="descriptionModal1984" tabindex="-1" aria-labelledby="descriptionModal1984Label"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="descriptionModal1984Label">
+              1984
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Nineteen Eighty-Four</strong>, published in 1949 by
+              George Orwell, is a landmark dystopian novel set in a totalitarian
+              future where the Party—led by the enigmatic Big Brother—wields
+              absolute control over truth, language, and individual thought.
+              The protagonist, Winston Smith, works at the Ministry of Truth,
+              where he falsifies historical records to fit the Party’s ever-
+              changing narrative. Haunted by memories of a freer past, he
+              begins a covert affair with Julia and dreams of rebellion,
+              only to discover the full horror of the Thought Police and the
+              extent of the regime’s psychological torture. Orwell’s chilling
+              vision introduces concepts such as “doublethink,” “Newspeak,”
+              and “Room 101,” warning of the danger of unchecked
+              authoritarianism. The novel remains profoundly relevant as a
+              cautionary tale about surveillance, propaganda, and the fragility
+              of freedom. :contentReference[oaicite:3]{index=3}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- The Alchemist -->
+    <div class="modal fade" id="descriptionModalAlchemist" tabindex="-1" aria-labelledby="descriptionModalAlchemistLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="descriptionModalAlchemistLabel">
+              The Alchemist
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>The Alchemist</strong>, by Paulo Coelho, is a modern
+              classic originally published in Portuguese in 1988. It tells the
+              allegorical story of Santiago, a young Andalusian shepherd who
+              dreams of finding treasure at the Egyptian pyramids. Guided by
+              a mysterious king, a crystal merchant, and an English
+              alchemist, Santiago learns to read the omens sprinkled
+              throughout life and discovers that his “Personal Legend” is the
+              path to true fulfillment. Along the way, he faces trials in the
+              desert, confronts his own fears, and comes to understand that
+              the real treasure lies not in gold but in self-knowledge and
+              unity with the Soul of the World. Coelho’s novel has inspired
+              millions worldwide to pursue their dreams and listen to their
+              hearts. :contentReference[oaicite:4]{index=4}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Sapiens -->
+    <div class="modal fade" id="descriptionModalSapiens" tabindex="-1" aria-labelledby="descriptionModalSapiensLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="descriptionModalSapiensLabel">
+              Sapiens: A Brief History of Humankind
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Sapiens</strong>, by Yuval Noah Harari, is a sweeping
+              exploration of human history—from the emergence of Homo sapiens
+              in Africa to the revolutions of agriculture, science, and
+              industry that shaped our modern world. Drawing on history,
+              biology, anthropology, and economics, Harari examines how
+              cognitive revolutions enabled language and imagined orders,
+              how the Agricultural Revolution led to the rise of cities and
+              kings, and how shared myths—money, religion, and nations—have
+              unified large populations. He also explores the Scientific
+              Revolution’s impact on global empires, capitalism, and human
+              happiness, asking whether technological progress has truly
+              served our well-being. Provocative and accessible, <em>Sapiens</em>
+              challenges readers to reconsider the narratives we live by and
+              the future we are creating. :contentReference[oaicite:5]{index=5}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Frankenstein -->
+    <div class="modal fade" id="descriptionModalFrankenstein" tabindex="-1"
+      aria-labelledby="descriptionModalFrankensteinLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="descriptionModalFrankensteinLabel">
+              Frankenstein
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Frankenstein; or, The Modern Prometheus</strong>,
+              published in 1818 by Mary Shelley, is a foundational Gothic
+              novel that explores ambition, creation, and responsibility. It
+              tells the story of Victor Frankenstein, a young Swiss scientist
+              who unlocks the secret of life and assembles a sentient creature
+              from stolen body parts. Horrified by his own work, Victor
+              abandons the being, who wanders the countryside, yearning for
+              companionship and exacting tragic revenge on its creator and
+              loved ones. Shelley probes the ethical limits of scientific
+              discovery, the nature of the soul, and the consequences of
+              playing God, crafting a cautionary tale that remains deeply
+              resonant in discussions of bioengineering and moral
+              responsibility. :contentReference[oaicite:6]{index=6}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- The Four Agreements -->
+    <div class="modal fade" id="descriptionModalFourAgreements" tabindex="-1"
+      aria-labelledby="descriptionModalFourAgreementsLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="descriptionModalFourAgreementsLabel">
+              The Four Agreements
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>The Four Agreements: A Practical Guide to Personal
+                Freedom</strong> is a bestselling self-help book by Don Miguel
+              Ruiz that distills ancient Toltec wisdom into four simple
+              principles designed to break self-limiting beliefs. Ruiz argues
+              that most of our suffering stems from agreements—beliefs and
+              expectations—we inherit from family, society, and culture. He
+              proposes four new agreements to replace these: (1) Be impeccable
+              with your word, speaking with integrity and avoiding
+              self-judgment; (2) Don’t take anything personally, recognizing
+              that others’ actions reflect their own realities; (3) Don’t
+              make assumptions, seeking clarity through communication; and
+              (4) Always do your best, understanding that effort will vary
+              day to day. By adopting these, readers can cultivate personal
+              freedom, true happiness, and deeper self-acceptance. :contentReference[oaicite:7]{index=7}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Atomic Habits -->
+    <div class="modal fade" id="descriptionModalAtomicHabits" tabindex="-1"
+      aria-labelledby="descriptionModalAtomicHabitsLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="descriptionModalAtomicHabitsLabel">
+              Atomic Habits
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Atomic Habits</strong> by James Clear is a #1 New York
+              Times bestseller and the most highly rated habits book on
+              Amazon. Clear presents a practical framework—the Four Laws of
+              Behavior Change—to help readers build good habits and break
+              bad ones through small, incremental improvements. He shows how
+              habits arise from a feedback loop of cue, craving, response,
+              and reward, and provides simple rules: make it obvious,
+              attractive, easy, and satisfying. Beyond techniques, Clear
+              emphasizes identity-based habits: true change happens when we
+              shift our self-belief, casting every small action as a “vote”
+              for the person we wish to become. Filled with real-world
+              examples and actionable strategies, <em>Atomic Habits</em>
+              teaches how 1% daily gains compound into remarkable results and
+              how to design lasting systems that go far beyond goal-setting. :contentReference[oaicite:8]{index=8}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+  
+
+  <!-- footer sec start -->
+
+  <!-- footer sec start -->
+<hr/>
+ 
+<footer>
+  <div class="container-fluid footer_sec" data-aos="fade-in">
+    <div class="row">
+      <div class="col-11 col-md-10 mx-auto">
+        <div class="row">
+          <div class="col-md-6 col-11 pr-5 mb-3">
+            <li>
+              <br>
+              <br>
+              <a href="index.html">
+                <figure>
+                <img src="images/ChatGPT Image May 6, 2025, 06_39_23 AM.png" alt="" /> 
+                </figure>
+              </a>
+            </li>
+            <br>
+          
+          </div>
+
+          <div class="col-md-3 col-11">
+            <ul>
+              <li>
+                <h5>QUICK LINKS</h5>
+              </li>
+              <div class="row ql-row">
+                <div class="column ql-col">
+                  <li><a href="./index.html">Home</a></li>
+                  <li><a href="./news.html">News</a></li>
+                  <li><a href="./blogs.html">Blogs</a></li>
+                  <li><a href="./research.html">Research</a></li>
+                </div>
+                <div class="column ql-col">
+                  <li><a href="./contactus.html">Books</a></li>
+                  <li><a href="./contactus.html">Contact</a></li>
+                 
+                </div>
+              </div>
+
+            </ul>
+          </div>
+
+          <div class="col-md-3 col-11">
+            <ul>
+              <li>
+                <h5>Contact</h5>
+              </li>
+              <li>
+                <span>Canterbury Christ Chruch University, Kent</span>
+              </li>
+              <!-- <li>
+                <span>Regional Plan 9, Multan, Pakistan</span>
+              </li> -->
+              <li>
+                <span>Software Technology Park, Hagenberg, Austria</span>
+              </li>
+              <li>
+                <span>Email: </span><a href="contact@goddard.ml">contact@eon.ml</a>
+              </li>
+              <li><span>Phone: </span><a href="https://wa.me/4368860567729?text=Thank%20you%20for%20contacting%20us" target="_blank">+44 778 60567729</a></li>
+              <li>
+                <a href="https://www.facebook.com/Goddard-AGI-103205568499831" target="blank"><i
+                    class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com/GoddardAGI?s=08" target="blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/company/goddard-agi" target="blank"><i
+                    class="fab fa-linkedin-in"></i></a>
+              </li>
+            </ul>
+          </div>
+          <div class="row copyright_text">
+            <p>© 2025 <span>Eon-Library</span> All Rights Reserved.</p>
+          </div>
+     
+        </div>
+
+   
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- footer sec end -->
+  <!-- footer sec end -->
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+    integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+    integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+    crossorigin="anonymous"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+    integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+    crossorigin="anonymous"></script>
+
+  <script type="text/javascript" src="js/particles.min.js"></script>
+  <script type="text/javascript" src="js/custom.js"></script>
+  <!-- <script type="text/javascript" src="js/index.js"></script> -->
+
+  <!-- Option 1: jQuery and Bootstrap Bundle (includes Popper) -->
+  <!-- <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script> -->
+
+  <!-- our aws data -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1500,
+    });
+  </script>
+ <!-- BOOTSTRAP JS BUNDLE -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+ <!-- CUSTOM JS -->
+ <script src="js/main.js"></script>
+</body>
+
+</html>
